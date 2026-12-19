@@ -1,13 +1,15 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/showcase/ember-banner.png">
-    <img src="assets/showcase/ember-motion.gif" alt="" width="1000">
-  </picture>
+  <img src="assets/showcase/app-icon.png" alt="Return to Tristram app icon: an ember-lit Android beneath a red hood, above a flaming D II." width="256" height="256">
 
   <h1>Return to Tristram</h1>
   <p>Diablo II: Lord of Destruction on Android, built on D2Decomp.</p>
   <p><strong>Development preview</strong> · Android 9+ · ARM64 · Bring your own game files</p>
   <p><a href="#play-on-android">Features</a> · <a href="#reforged-sprite-atlas">Sprite atlas</a> · <a href="ANDROID-STATUS.md">Release status</a> · <a href="ATTRIBUTION.md">Credits</a></p>
+
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/showcase/ember-banner.png">
+    <img src="assets/showcase/ember-motion.gif" alt="" width="780">
+  </picture>
 </div>
 
 ## Play on Android

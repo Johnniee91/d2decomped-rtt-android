@@ -44,6 +44,8 @@ The runtime set is shown as a contact sheet. It’s original project artwork, no
 
 [**D2Decomp**](https://github.com/psi29a/d2decomped) is our upstream engine. [**BaseMod**](https://www.moddb.com/mods/basemod), [**D2GL**](https://github.com/bayaraa/d2gl), and [**Project Diablo 2 / BH**](https://github.com/Project-Diablo-2/BH) are references for native functionality.
 
+**Additional mod references (Android ports in development):** **d2colorbeams 1.0** by **M.D. / MagicMatze**, and **Treasure Goblins Plugin v1.0** by **Nizari and Jetaman** (Jetaman led the animation work). Credit is for the original projects; this fork does not redistribute their archives or extracted assets.
+
 [Credits and attribution](ATTRIBUTION.md) · [Code license](LICENSE) · [Upstream documentation](https://github.com/psi29a/d2decomped#readme)
 
 Unofficial and not affiliated with Blizzard Entertainment or the mod teams credited here.
